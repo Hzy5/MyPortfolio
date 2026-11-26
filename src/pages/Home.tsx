@@ -17,7 +17,7 @@ export function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
           >
-            7+ Years Experience
+            8+ Years Experience
           </motion.span>
           <motion.h1
             className="hero-name"

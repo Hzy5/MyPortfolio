@@ -29,9 +29,55 @@ export const SKILL_CATEGORIES = [
 ]
 
 export const ABOUT_STATS = [
-  { value: '7+', label: 'Years', icon: '📅' },
+  { value: '8+', label: 'Years', icon: '📅' },
   { value: '35+', label: 'Apps Shipped', icon: '📱' },
   { value: 'iOS · Android', label: 'Platforms', icon: '💻' },
+]
+
+export interface ExperienceItem {
+  role: string
+  company: string
+  type: string
+  period: string
+  desc: string
+}
+
+export const EXPERIENCE: ExperienceItem[] = [
+  {
+    role: 'Senior Software Engineer',
+    company: 'Techificent',
+    type: 'Full-time',
+    period: 'Feb 2021 – Aug 2026',
+    desc: 'Lead iOS/mobile engineer. Led teams, mentored developers, and owned apps from first commit to App Store release, including VOIP calling, live streaming, and machine learning features. Started on Techificent projects in Sep 2020.',
+  },
+  {
+    role: 'Junior iOS Developer',
+    company: 'Softzee Solutions (Pvt) Ltd.',
+    type: 'Full-time',
+    period: 'May 2018 – Jan 2021',
+    desc: 'Built iOS apps using Firebase, payment methods, in-app purchases, and Web APIs.',
+  },
+  {
+    role: 'iOS Developer',
+    company: 'TheRabt',
+    type: 'Part-time',
+    period: 'Apr 2018 – Dec 2018',
+    desc: 'Built and shipped iOS features, focusing on app performance, quality, and clean, maintainable code.',
+  },
+  {
+    role: 'iOS Developer Intern',
+    company: 'DevSol Pakistan',
+    type: 'Internship',
+    period: 'Feb 2018 – May 2018',
+    desc: 'Learned Swift and built 2 apps (Messaging and E-Commerce) under the supervision of the Lead iOS Developer.',
+  },
+  {
+    role: 'Android Developer (University FYP)',
+    company: 'Softzee Solutions (Pvt) Ltd.',
+    type: 'Internship',
+    period: 'Aug 2015 – Feb 2018',
+    desc: 'Android and game development, including my university final year project (FYP).',
+  },
 ]
 
 export const EXPERTISE_AREAS = [
@@ -45,6 +91,13 @@ export const EXPERTISE_AREAS = [
 ]
 
 export const PROJECTS = [
+  { name: 'QR Review AI', role: 'Senior Software Engineer', desc: 'SaaS for shops to collect Google reviews via QR codes and reply with AI under approved automation settings.', tech: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'BullMQ', 'OpenAI', 'Stripe'], appStore: null, playStore: null },
+  { name: 'Biter', role: 'Senior Software Engineer', desc: 'Restaurant map app — save places, ranked lists, trusted food people, and an AI concierge for where to eat.', tech: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'Maps'], appStore: null, playStore: null },
+  { name: 'MoneyRipple', role: 'Senior Software Engineer', desc: 'Personal finance tracker for income, expenses, budgets, receipts, and splitting bills with friends.', tech: ['React Native', 'Expo', 'Firebase', 'TypeScript', 'Redux'], appStore: null, playStore: null },
+  { name: 'DevLens', role: 'Senior Software Engineer', desc: 'Drop the error. See what’s actually wrong — paste a crash, log, or screenshot and get a diagnosis.', tech: ['Next.js', 'TypeScript', 'OpenAI', 'Tailwind CSS'], appStore: null, playStore: null },
+  { name: 'CallIt', role: 'Senior Software Engineer', desc: 'Give CallIt your options and it makes the call — one winner, with clear reasons why.', tech: ['Next.js', 'TypeScript', 'OpenAI', 'Tailwind CSS'], appStore: null, playStore: null },
+  { name: 'HZY DevTools', role: 'Senior Software Engineer', desc: 'Free browser-based developer tools for Swift, TypeScript, Kotlin, JSON, JWTs, hashing, diffs, and iOS app icons.', tech: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS'], appStore: null, playStore: null, screenshotSource: 'website' as const },
+  { name: 'One Line Puzzle', role: 'Software Engineer', desc: 'Portrait one-line drawing puzzle game: trace each shape in a single continuous stroke.', tech: ['Unity', 'C#', 'URP'], appStore: null, playStore: null },
   { name: 'Verifind Marketplace', role: 'Senior Software Engineer', desc: 'Multi-vendor marketplace with vetted sellers, social discovery feed, and admin-managed listings.', tech: ['React Native', 'Firebase', 'Node.js'], appStore: 'https://apps.apple.com/us/app/verifind-marketplace/id6739537089', playStore: 'https://play.google.com/store/apps/details?id=com.verifindapp.app&hl=en' },
   { name: 'Authentic Detective', role: 'Senior Software Engineer', desc: 'Platform for fashion enthusiasts and luxury brand connoisseurs.', tech: ['React Native', 'Swift', 'Kotlin'], appStore: 'https://apps.apple.com/us/app/authentic-detective/id1659681647', playStore: 'https://play.google.com/store/apps/details?id=com.techificent.authenticdetetctive&hl=en' },
   { name: 'Remember RQR', role: 'Senior Software Engineer', desc: 'Honor veterans by creating detailed profiles with metal QR codes on gravestones.', tech: ['Swift', 'Kotlin', 'QR Code'], appStore: null, playStore: 'https://play.google.com/store/apps/details?id=com.remember.rqr&hl=en', screenshotSource: 'playstore' as const },

@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { PageTransition, itemVariants } from '../components/PageTransition'
-import { SKILL_CATEGORIES, ABOUT_STATS, EXPERTISE_AREAS } from '../data'
+import { SKILL_CATEGORIES, ABOUT_STATS, EXPERTISE_AREAS, EXPERIENCE } from '../data'
 import './About.css'
 
 export function About() {
@@ -11,7 +11,7 @@ export function About() {
         <motion.div className="about-hero" variants={itemVariants}>
           <h2 className="section-title">About Me</h2>
           <p className="about-lead">
-            I build mobile apps people love. 7+ years. iOS & Android. Fitness, e-commerce, telehealth, social—I've shipped them all.
+            I build mobile apps people love. 8+ years. iOS & Android. Fitness, e-commerce, telehealth, social—I've shipped them all.
           </p>
         </motion.div>
 
@@ -48,6 +48,25 @@ export function About() {
             BSCS from University of Sargodha (2013–2017). Lahore before that.
           </p>
         </motion.div>
+
+        {/* Work experience */}
+        <motion.h3 className="about-subtitle section-title-spaced" variants={itemVariants}>
+          Experience
+        </motion.h3>
+        <motion.ol className="experience-timeline" variants={itemVariants}>
+          {EXPERIENCE.map((item) => (
+            <li key={`${item.company}-${item.period}`} className="experience-item">
+              <div className="experience-header">
+                <h4 className="experience-role">{item.role}</h4>
+                <span className="experience-period">{item.period}</span>
+              </div>
+              <p className="experience-company">
+                {item.company} · {item.type}
+              </p>
+              <p className="experience-desc">{item.desc}</p>
+            </li>
+          ))}
+        </motion.ol>
 
         {/* Expertise areas */}
         <motion.h3 className="about-subtitle section-title-spaced" variants={itemVariants}>
